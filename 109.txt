@@ -22,15 +22,12 @@ CCTV4K,http://183.236.43.98:4111/udp/239.77.0.174:5146$128
 CCTV4K,http://60.4.28.14:8077/rtp/239.253.92.219:6228$128
 CCTV8K,http://192.151.150.154/live/cctv8k.m3u8$128
 Love Nature 4K,https://pb-ehs1glsha1juy.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ehs1glsha1juy/f2141f37-1f48-475b-ba54-b9efb62346db/0.m3u8$448,1.33
-东方卫视4K,http://bp-resource-dfl.bestv.cn/148/3/video.m3u8$128,4.95
-东方卫视4K,https://bp-resource-dfl.bestv.cn/148/3/video.m3u8$128,4.53
 广东卫视4K,http://home.amucn.net:8800/rtp/239.49.1.26:8000$128
 河北卫视4K,https://event.pull.hebtv.com/live/live101.m3u8$128,26.32
 河北卫视4K,https://event.pull.hebtv.com:443/live/live101.m3u8$128,19.98
 湖南卫视4K,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8$128,108.09
 湖南卫视4K,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8$128,104.7
 江苏卫视4K,http://8.138.7.223/tv/jsws4k.php$128
-深圳卫视4K,http://59.39.89.130:60901/tsfile/live/0125_11.m3u8?key=txiptv&playlive=1&authid=0$256,0.8
 苏州4K,https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8$128,38.53
 苏州4K,https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8$128,16.74
 浙江卫视4K,https://bd-xwl.cztv.com/live/channel4k2160p.m3u8$128,3.54

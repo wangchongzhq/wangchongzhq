@@ -15,11 +15,24 @@ Love Nature 4K,https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8$448
 四川卫视,http://rfx2025.shunderen.top:2345/udp/239.77.1.30:5146$448
 
 4K频道,#genre#
+CCTV4K,http://220.169.100.41:10087/udp/239.76.254.64:9000$湖南电信22
+CCTV4K,http://171.213.211.205:8188/udp/239.94.0.20:5140$四川电信31
+CCTV4K,http://120.0.49.216:9999/rtp/239.253.93.134:6631$河北联通12
+CCTV4K,http://121.29.90.151:7077/rtp/239.253.93.134:6631$河北联通22
+CCTV4K,http://171.83.46.66:4022/rtp/239.69.1.12:9712$湖北电信11
+CCTV4K,http://221.232.103.122:9999/rtp/239.69.1.12:9712$湖北电信31
+CCTV4K,http://120.0.49.216:9999/rtp/239.253.92.219:6228$河北联通11
+CCTV4K,http://111.227.173.10:4022/rtp/239.254.201.67:6000$河北电信21
+CCTV4K,http://111.226.232.87:10010/rtp/239.254.201.67:6000$河北电信31
+CCTV4K,http://111.227.202.189:4022/rtp/239.254.201.67:6000$河北电信11
+CCTV4K,http://121.29.90.151:7077/rtp/239.253.92.219:6228$河北联通21
+CCTV4K,http://220.169.100.41:10087/udp/239.76.254.101:9000$湖南电信21
 Love Nature 4K,https://pb-ehs1glsha1juy.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ehs1glsha1juy/f2141f37-1f48-475b-ba54-b9efb62346db/0.m3u8$448,0.8
+河北卫视4K,https://event.pull.hebtv.com:443/live/live101.m3u8
 苏州4K,https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8$128,10.82
 浙江卫视4K,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8$128,16.2
 浙江卫视4K,https://bd-xwl.cztv.com/live/channel4k2160p.m3u8$128,1.01
-浙江卫视4K,http://8.134.101.151/zjws4k$128,0.06 
+浙江卫视4K,http://8.134.101.151/zjws4k$128,0.06
 
 🇨🇳 高码,#genre#
 CCTV1,http://[2409:8087:8:21::11]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226431/1.m3u8?GuardEncType=2&accountinfo=~~V2.0~e2qS8h6u-xp3gd50vNr1sw~_eNUbgU9sJGUcVVduOMKhafLvQUgE_zlz_7pvDimJNPPFD3HVWEytEVyliOxehfe%2CEND$256,72.18

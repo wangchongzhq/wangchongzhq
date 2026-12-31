@@ -10,6 +10,10 @@ Love Nature 4K,https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
 4K频道,#genre#
 CCTV4K,http://121.29.90.151:7077/rtp/239.253.92.219:6228
 CCTV4K,http://60.4.28.38:8077/rtp/239.253.92.219:6228
+CCTV4K,http://220.169.109.72:802/udp/239.76.254.101:9000
+CCTV4K,http://111.227.202.12:4022/rtp/239.254.201.67:6000
+CCTV4K,http://118.251.60.110:8888/udp/239.76.254.101:9000
+CCTV4K,http://220.169.100.41:10087/udp/239.76.254.101:9000
 Love Nature 4K,https://pb-ehs1glsha1juy.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ehs1glsha1juy/f2141f37-1f48-475b-ba54-b9efb62346db/0.m3u8
 翡翠台4K,https://cdn3.indevs.in/stream/tvb/fct4k/
 苏州4K,https://live-auth.51kandianshi.com/szgd/csztv4k_4k.m3u8
@@ -22,6 +26,7 @@ Love Nature 4K,https://pb-ehs1glsha1juy.akamaized.net/v1/manifest/3722c60a815c19
 浙江卫视4K,https://bd-xwl.cztv.com/live/channel4k2160p.m3u8
 浙江卫视4K,http://45.192.97.170:8880/play/6561.m3u8
 浙江卫视4K,http://45.192.97.170:8880/play/1880.m3u8
+
 
 假4K频道,#genre#
 CCTV4K,http://107.150.60.122/live/cctv4k.m3u8

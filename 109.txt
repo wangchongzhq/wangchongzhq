@@ -7,7 +7,6 @@ CCTV9,http://112.27.5.218:9901/tsfile/live/faacts/0009_1.m3u8?key=txiptv&playliv
 CCTV16,http://112.27.5.218:9901/tsfile/live/faacts/1001_1.m3u8?key=txiptv&playlive=1&authid=0
 Love Nature,https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
 
-
 4K频道,#genre#
 CCTV4K,http://121.29.90.151:7077/rtp/239.253.92.219:6228
 CCTV4K,http://60.4.28.38:8077/rtp/239.253.92.219:6228
@@ -16,6 +15,7 @@ CCTV4K,http://111.227.202.12:4022/rtp/239.254.201.67:6000
 CCTV4K,http://118.251.60.110:8888/udp/239.76.254.101:9000
 CCTV4K,http://220.169.100.41:10087/udp/239.76.254.101:9000
 Love Nature,https://pb-ehs1glsha1juy.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ehs1glsha1juy/f2141f37-1f48-475b-ba54-b9efb62346db/0.m3u8
+深圳卫视4K,http://livepull-tcyzb.sztv.com.cn/4KBack.m3u8
 苏州4K,https://live-auth.51kandianshi.com/szgd/csztv4k_4k.m3u8
 苏州4K,http://live-auth.51kandianshi.com/szgd/csztv4k_4k.m3u8
 苏州4K,https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
@@ -34,7 +34,6 @@ CCTV8K,http://192.151.150.154/live/cctv8k.m3u8
 CCTV8K,http://104.152.209.49:8181/720p/cctv8k.m3u8
 东方卫视4K,http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 东方卫视4K,https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
-深圳卫视4K,http://livepull-tcyzb.sztv.com.cn/4KBack.m3u8
 苏州4K,http://live-auth.51kandianshi.com/szgd/csztv4k_fhd.m3u8
 苏州4K,http://tylive.kan0512.com/norecord/csztv4k_fhd.m3u8
 苏州4K,https://tylive.kan0512.com/norecord/csztv4k_fhd.m3u8
